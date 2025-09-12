@@ -1,4 +1,4 @@
-# Hero Section Matrix Effect
+# Matrix Background Effect
 
 A Matrix movie style falling code animation built with Canvas and JavaScript.  
 Designed for use in the hero section of a website and follows the mouse for a localized effect, but can be used anywhere.
